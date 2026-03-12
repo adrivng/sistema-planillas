@@ -1,0 +1,29 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    background: #f4f4f4;
+}
+h1 {
+    color: #333;
+}
+table {
+    background: white;
+    border-collapse: collapse;
+    width: 100%;
+}
+th {
+    background: #007a4d;
+    color: white;
+}
+td, th {
+    padding: 8px;
+    border: 1px solid #ccc;
+}
+.mensaje {
+    background: #d4edda;
+    color: #155724;
+    padding: 10px;
+    border: 1px solid #c3e6cb;
+    border-radius: 4px;
+    margin-bottom: 15px;
+}
